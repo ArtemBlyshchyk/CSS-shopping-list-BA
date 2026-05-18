@@ -1,0 +1,175 @@
+:root {
+  /* =================BACKGROUND=============== */
+  --main-bg-color: #3b3f45;
+  --header-bg-color: #4a4f56;
+  --footer-bg-color: #4a4f56;
+  --checkbox-bg-color: #88839e;
+  --checkbox-second-bg-color: #76708f;
+  --checkbox-checked-bg-color: #847e9a;
+  --checkbox-hover-bg-color: #625e77;
+  --focus-bg-color: #ff0000;
+  --border-color: #ffffff;
+
+  /* ====================TEXT COLOR================ */
+  --primary-text-color: #ff8984;
+  --main-text-color: #ffffff;
+  --main-checked-color: #9b96ac;
+
+  /* ===================FONT SIZE================= */
+  --header-title-fontSize: 24px;
+  --header-text-fontSize: 16px;
+  --main-fontSize: 18px;
+  --main-span-fontSize: 11px;
+}
+
+h1,
+p,
+ul,
+input {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+
+  min-height: 100vh;
+
+  background-color: var(--main-bg-color);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 793px;
+  max-width: 793px;
+}
+
+.header {
+  background-color: #4a4f56;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+
+  height: 82px;
+}
+
+.header > h1 {
+  color: var(--primary-text-color);
+  font-size: var(--header-title-fontSize);
+}
+
+.header > h1 + p {
+  color: var(--primary-text-color);
+  font-size: var(--header-text-fontSize);
+}
+
+/* ===========MAIN SECTION============= */
+
+section[class="shopping-container container"] {
+  padding: 20px 0 45px 0;
+  background-color: var(--main-bg-color);
+
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+
+  display: flex;
+  justify-content: center;
+}
+
+.shopping-list li {
+  width: 534px;
+  height: 45px;
+  min-height: 45px;
+  list-style: none;
+  box-sizing: border-box;
+
+  background-color: var(--checkbox-bg-color);
+  color: var(--main-text-color);
+
+  padding-left: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  cursor: pointer;
+  transition: all 0.1s ease-in;
+}
+
+input[type="checkbox"] {
+  accent-color: #ffffff; /* Changed checkbox background color */
+}
+
+/* ===========PSEUDO-CLASSES START============ */
+.shopping-list li:nth-child(2n) {
+  background-color: var(--checkbox-second-bg-color);
+}
+
+.shopping-list li:hover {
+  background-color: var(--checkbox-hover-bg-color);
+  border-top: 3px solid var(--border-color);
+  border-bottom: 3px solid var(--border-color);
+}
+
+input:checked + label {
+  text-decoration: line-through;
+  color: var(--main-checked-color);
+}
+
+.shopping-list li:active {
+  background-color: var(--focus-bg-color);
+}
+/* ===========PSEUDO-CLASSES END============== */
+
+label[for] {
+  font-size: var(--main-fontSize);
+}
+
+label[for] > span {
+  font-size: var(--main-span-fontSize);
+  position: relative;
+  top: -2px; /* adjust value */
+}
+label[for] > span::before {
+  content: "(";
+}
+label[for] > span::after {
+  content: ")";
+}
+
+/* ==================FOOTER================= */
+footer {
+  background-color: var(--main-bg-color);
+
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+
+  padding-bottom: 45px;
+}
+footer[class="container"] > p {
+  width: 534px;
+  height: 45px;
+  margin: 0 auto;
+
+  background-color: var(--footer-bg-color);
+  font-size: var(--main-fontSize);
+  color: var(--primary-text-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
