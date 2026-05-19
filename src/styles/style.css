@@ -109,6 +109,10 @@ section[class="shopping-container container"] {
   transition: all 0.1s ease-in;
 }
 
+.shopping-list li * {
+  cursor: inherit;
+}
+
 input[type="checkbox"] {
   accent-color: #ffffff; /* Changed checkbox background color */
 }
