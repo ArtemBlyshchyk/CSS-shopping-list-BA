@@ -101,6 +101,8 @@ section[class="shopping-container container"] {
 
   padding-left: 12px;
 
+  position: relative;
+
   display: flex;
   align-items: center;
   gap: 16px;
@@ -140,6 +142,10 @@ input:checked + label {
 
 label[for] {
   font-size: var(--main-fontSize);
+  position: absolute;
+  inset: 0;
+  align-content: center;
+  padding-left: 43px;
 }
 
 label[for] > span {
